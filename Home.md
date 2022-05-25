@@ -1,8 +1,9 @@
 Scolr es una aplicación web, desarrolladas por investigadores del centro de investigación LIFIA con el propósito de acelerar, simplificar y guiar el desarrollo de revisiones y mapeos de literatura. 
 
-Para iniciar una revisión o mapeo de literatura en Scolr alguno de los interesados solicita un código de acceso que actúa como llave a la revisión. Cualquier usuario con el código puede contribuir. 
+Para iniciar una revisión o mapeo de literatura en Scolr alguno de los interesados solicita un código de acceso que actúa como llave a la revisión. Cualquier usuario con el código puede contribuir. Scolr solicita el email del usuario, pero solo lo utiliza para "firmar" sus contribuciones. 
 
-![image](https://user-images.githubusercontent.com/737620/170375317-d79c539e-d77c-4efc-aaff-79a0b0b2a73a.png)
+![Screen Shot 2022-05-25 at 17 27 50](https://user-images.githubusercontent.com/737620/170375433-1b1864d3-fb19-4d61-bc0a-29c2bb2b5c64.png)
+
 Figura 1: Tareas de una revisión con Scolr
 
 Scolr organiza la revisión en 6 en tareas (Fig. 1), que se presentan al investigador en 6 solapas de la aplicación. 
