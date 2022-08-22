@@ -1,6 +1,6 @@
 Scolr es una aplicación web, desarrolladas por investigadores del centro de investigación LIFIA con el propósito de acelerar, simplificar y guiar el desarrollo de revisiones y mapeos de literatura. 
 
-La forma mas directa de entender Scolar, es ver [el video-tutorial](https://youtu.be/CKBrcYNscvY).
+La forma mas directa de entender Scolr, es ver [el video-tutorial](https://youtu.be/CKBrcYNscvY).
 
 Para iniciar una revisión o mapeo de literatura en Scolr alguno de los interesados solicita un código de acceso que actúa como llave a la revisión. Cualquier usuario con el código puede contribuir. Scolr solicita el email del usuario, pero solo lo utiliza para "firmar" sus contribuciones. 
 
